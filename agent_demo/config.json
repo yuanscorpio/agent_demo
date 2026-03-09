@@ -1,0 +1,13 @@
+{
+  "model": {
+    "provider": "zhipu",
+    "api_key": "63309e9b27ce4e86aed204752ea265a2.fEk0K6yLiuvE8twH",
+    "model_name": "glm-4",
+    "temperature": 0.7,
+    "base_url": "https://open.bigmodel.cn/api/paas/v4"
+  },
+  "paths": {
+    "output_dir": "D:\\ai_study\\agent_demo\\generated_code",
+    "skills_dir": "D:\\ai_study\\agent_demo\\skills"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model": {
+    "provider": "zhipu",
+    "api_key": "your-zhipu-api-key-here",
+    "model_name": "glm-4",
+    "temperature": 0.7,
+    "base_url": "https://open.bigmodel.cn/api/paas/v4"
+  },
+  "paths": {
+    "output_dir": "D:\\ai_study\\agent_demo\\generated_code",
+    "skills_dir": "D:\\ai_study\\agent_demo\\skills"
+  },
+  "skills": {
+    "default": "SKILL.md",
+    "available": [
+      "SKILL.md",
+      "python_basic.md",
+      "web_development.md",
+      "data_science.md",
+      "game_development.md"
+    ],
+    "active": "SKILL.md"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "skills": {
+    "data_science.md": {
+      "description": "description: \"Data science and machine learning best practices with Python\"",
+      "sections": [
+        "数据处理规范",
+        "可视化最佳实践",
+        "机器学习流程",
+        "模型评估",
+        "数据预处理",
+        "工具和库",
+        "实验管理"
+      ],
+      "categories": [
+        "data-science"
+      ],
+      "tags": [
+        "python",
+        "data",
+        "ml"
+      ],
+      "priority": 6,
+      "size": 781
+    },
+    "game_development.md": {
+      "description": "description: \"Game development patterns and best practices using Python\"",
+      "sections": [
+        "Pygame基础规范",
+        "游戏设计原则",
+        "性能优化",
+        "音频处理",
+        "输入处理",
+        "网络功能",
+        "UI设计",
+        "调试工具"
+      ],
+      "categories": [
+        "game"
+      ],
+      "tags": [
+        "python",
+        "game"
+      ],
+      "priority": 5,
+      "size": 564
+    },
+    "python_basic.md": {
+      "description": "description: \"Python development best practices and coding standards\"",
+      "sections": [
+        "编码规范",
+        "数据类型处理",
+        "函数设计",
+        "文件操作",
+        "性能优化",
+        "调试提示"
+      ],
+      "categories": [
+        "general"
+      ],
+      "tags": [
+        "python",
+        "general"
+      ],
+      "priority": 7,
+      "size": 638
+    },
+    "SKILL.md": {
+      "description": "description: \"General code generation guidelines and best practices\"",
+      "sections": [
+        "Coding Standards",
+        "Best Practices",
+        "Technical Requirements",
+        "Project-Specific Guidelines"
+      ],
+      "categories": [],
+      "tags": [
+        "general"
+      ],
+      "priority": 9,
+      "size": 1001
+    },
+    "template.md": {
+      "description": "[Describe the purpose and scope of this skill]",
+      "sections": [
+        "Use this template to create new skill files",
+        "Skill Overview",
+        "Coding Standards",
+        "Best Practices",
+        "Technical Requirements",
+        "Performance Considerations",
+        "Security Guidelines",
+        "Testing Guidelines",
+        "Project-Specific Guidelines"
+      ],
+      "categories": [],
+      "tags": [
+        "api"
+      ],
+      "priority": 5,
+      "size": 961
+    },
+    "web_development.md": {
+      "description": "description: \"Web development patterns and best practices for modern web applications\"",
+      "sections": [
+        "Flask框架规范",
+        "API设计原则",
+        "数据库操作",
+        "安全考虑",
+        "前端集成",
+        "性能优化",
+        "测试"
+      ],
+      "categories": [
+        "web"
+      ],
+      "tags": [
+        "web",
+        "api"
+      ],
+      "priority": 7,
+      "size": 676
+    }
+  }
+}

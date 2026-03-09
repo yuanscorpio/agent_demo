@@ -1,0 +1,6 @@
+langchain
+langchain-openai
+zhipuai
+openai
+python-dotenv
+click
